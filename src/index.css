@@ -19,21 +19,21 @@
     }
 
     body {
-        @apply font-dmSans text-grey-15 bg-white-97;
+        @apply font-dmSans text-grey-15 bg-white-97 antialiased overflow-x-hidden;
     }
 }
 
 @layer utilities {
     .container {
-        @apply px-4 mx-auto sm:max-w-[540px] md:max-w-[720px] lg:max-w-[960px] xl:max-w-[1130px] 2xl:max-w-[1380px];
+        @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
     }
 
     button {
-        @apply cursor-pointer block;
+        @apply cursor-pointer;
     }
 
     p {
-        @apply text-sm md:text-base lg:text-lg leading-normal;
+        @apply text-base leading-relaxed;
     }
 
     h1,
@@ -44,7 +44,7 @@
     }
 
     .section {
-        @apply pt-20 lg:mt-32;
+        @apply mt-20 scroll-mt-24 lg:mt-32;
     }
 
     h2 {
@@ -57,10 +57,10 @@
 }
 @layer components {
     .first-bn {
-        @apply max-lg:w-[80%] text-lg  bg-orange-50 text-white-97 px-7 py-2 font-semibold rounded-lg leading-tight hover:bg-orange-50/90;
+        @apply inline-block text-base bg-orange-50 text-white px-7 py-3 font-semibold rounded-xl leading-tight shadow-lg shadow-orange-50/30 transition hover:bg-orange-50/90 hover:-translate-y-0.5;
     }
     .second-bn {
-        @apply max-lg:w-[80%] text-lg  bg-orange-90 text-black font-semibold px-7 py-2 rounded-lg leading-tight hover:bg-orange-90/50 hover:text-orange-50;
+        @apply inline-block text-base bg-orange-90 text-black font-semibold px-7 py-3 rounded-xl leading-tight transition hover:bg-orange-75 hover:text-orange-50;
 
 
     }
@@ -68,17 +68,10 @@
 
 
 .nabar {
-    @apply lg:hidden fixed top-0 left-0 z-30 h-screen bg-white w-full flex items-center justify-center flex-col translate-y-full transition-transform ;
+    @apply lg:hidden fixed top-0 left-0 z-40 h-screen bg-white w-full flex items-center justify-center flex-col translate-y-full transition-transform duration-300;
 }
 .active {
     @apply translate-y-0 ;
-}
-.thaaa {
-    animation: fraam 8s linear infinite;
-}
-@keyframes fraam {
-    from {transform: translateX(100%); }
-    to {transform: translateX(-100%); }
 }
 .mma {
     animation: tafe 8s ease infinite;

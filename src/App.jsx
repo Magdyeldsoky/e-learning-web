@@ -1,29 +1,23 @@
-import Header from "./com/Header.jsx";
-import Hero from "./com/Hero.jsx";
-import Brob from "./com/brob.jsx";
-import Corses from "./com/corses.jsx";
-import TEstma from "./com/TEstma.jsx";
-import Frequ from "./com/Frequ.jsx";
-import Footer from "./com/footer.jsx";
+import Header from "./components/Header.jsx";
+import Hero from "./components/Hero.jsx";
+import Benefits from "./components/Benefits.jsx";
+import Courses from "./components/Courses.jsx";
+import Testimonials from "./components/Testimonials.jsx";
+import Faq from "./components/Faq.jsx";
+import Footer from "./components/Footer.jsx";
 
-const App = () => {
-    return (
-
-        <main>
-            <Header/>
-            <div className="mt-10 mx-10">
-                <Hero/>
-                <Brob/>
-                <Corses/>
-                <TEstma/>
-                <Frequ/>
-
-            </div>
-            <Footer/>
-
-        </main>
-
-
-    )
+export default function App() {
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <Benefits />
+        <Courses />
+        <Testimonials />
+        <Faq />
+      </main>
+      <Footer />
+    </>
+  );
 }
-export default App
